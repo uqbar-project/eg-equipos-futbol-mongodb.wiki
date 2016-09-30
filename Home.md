@@ -8,6 +8,8 @@ De cada jugador podemos saber:
 se puede pensar qué otros datos podrían interesarnos.
 
 
+![planteles de equipos de futbol](https://cloud.githubusercontent.com/assets/4549002/18992001/421e0246-86f2-11e6-8d95-582b6665ed07.png)
+
 ## Casos de uso
 Los casos de uso pedidos son:
 
